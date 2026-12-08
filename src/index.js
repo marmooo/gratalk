@@ -1,5 +1,5 @@
 import { Collapse } from "https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/+esm";
-import { default as numberToWords } from "https://cdn.jsdelivr.net/npm/number-to-words@1.2.4/+esm";
+import { default as numberToWords } from "https://cdn.jsdelivr.net/npm/number-to-words@1.2.5/+esm";
 import { createWorker } from "https://cdn.jsdelivr.net/npm/emoji-particle@0.0.4/+esm";
 
 const replyPlease = document.getElementById("replyPlease");
